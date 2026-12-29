@@ -22,8 +22,8 @@
 #include <DHT.h>
 
 // ---------------- Wi-Fi & Telemetry Settings ----------------
-const char* WIFI_SSID     = "Reshmi";
-const char* WIFI_PASSWORD = "Reshmi@23";
+const char* WIFI_SSID     = "";
+const char* WIFI_PASSWORD = "";
 
 // Target Server URL: Live cloud endpoint with /api/telemetry path
 const char* SERVER_URL    = "https://eco2-0.onrender.com/api/telemetry";
