@@ -27,6 +27,12 @@ The dashboard provides sensor data visualization, historical plots, alerts, and 
 
 ![EcoSense AI Hardware Components](Images/hardware-prototype.png.jpeg)
 
+## Arduino Source Code
+
+The complete Arduino firmware used in the EcoSense AI hardware prototype is available here:
+
+[View Arduino Source Code](EcoSense_AI.ino)
+
 ## Technologies Used
 
 - ESP32
