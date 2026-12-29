@@ -21,11 +21,11 @@ The system integrates multiple sensors to collect agricultural data and presents
 
 The dashboard provides sensor data visualization, historical plots, alerts, and an interactive simulation interface.
 
-![EcoSense AI Dashboard](images/dashboard.png)
+![EcoSense AI Dashboard](Images/dashboard.png.jpeg)
 
 ## Hardware Prototype
 
-![EcoSense AI Hardware Components](images/hardware-prototype.png)
+![EcoSense AI Hardware Components](Images/hardware-prototype.png.jpeg)
 
 ## Technologies Used
 
